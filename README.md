@@ -2,13 +2,14 @@
 
 My personal portfolio website, live at **[crypticwho.site](https://crypticwho.site)**.
 
-A single-page site built from scratch that introduces who I am, my skills, projects, certifications and experience, with a GitHub activity section and a contact card you can save as a vCard.
+A single-page site built from scratch that introduces who I am: skills, work experience, projects, education, achievements and contact details. It opens with a scroll-driven chart that turns scattered data points into a trend line, and includes a downloadable CV and a contact card you can save as a vCard.
 
 ## Tech stack
 
 - HTML, CSS and vanilla JavaScript in a single `index.html`
 - [GSAP](https://gsap.com/) with ScrollTrigger for scroll animations
-- [Chart.js](https://www.chartjs.org/) for the skills radar chart
+- Canvas and SVG for the charts, skill rings and diagrams
+- The [GitHub API](https://docs.github.com/en/rest) for the live repository list
 - Hosted on GitHub Pages with a custom domain
 
 ## Run locally
